@@ -1,0 +1,95 @@
+/* Full page green gradient background */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #00c853, #b9f6ca);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+/* Form container with glass effect */
+.form-container {
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 40px 50px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    width: 350px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    text-align: left;
+}
+
+/* Headings */
+.form-container h1 {
+    margin-bottom: 25px;
+    color: #333;
+    text-align: center;
+}
+
+/* Input fields */
+.form-container input[type="text"],
+.form-container input[type="email"],
+.form-container input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+/* Submit button */
+.form-container input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #00c853, #66ffa6);
+    color: black;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s ease;
+}
+
+.form-container input[type="submit"]:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* Error message */
+.error-message {
+    color: #ff3d00;
+    margin-bottom: 15px;
+}
+
+/* Links */
+.form-container a {
+    color: #00c853;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.form-container a:hover {
+    opacity: 0.8;
+}
+
+/* Labels */
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Home page specific */
+.home-container {
+    text-align: center;
+    width: 400px;
+}

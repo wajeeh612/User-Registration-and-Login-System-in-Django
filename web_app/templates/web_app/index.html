@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {% load static %}
+    <meta charset="UTF-8">
+    <title>Home</title>
+    <link rel="stylesheet" href="{% static 'web_app/styles.css' %}">
+</head>
+<body>
+    <div class="form-container home-container">
+        <h1>Welcome {{ request.user.username }}</h1>
+        <p>You are logged in!</p>
+        <a href="{% url 'logout' %}" class="logout-button">Logout</a>
+    </div>
+</body>
+</html>
